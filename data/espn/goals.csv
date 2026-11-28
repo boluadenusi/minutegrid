@@ -25785,6 +25785,9 @@ L1,401884720,2026-11-27,268,Borussia Mönchengladbach,Werder Bremen,196029,Franc
 L1,401884720,2026-11-27,268,Borussia Mönchengladbach,Werder Bremen,196029,Franck Honorat,78,0,78,False,False,False
 L1,401884720,2026-11-27,137,Werder Bremen,Borussia Mönchengladbach,312112,Eren Dinkci,85,0,85,False,False,False
 L1,401884720,2026-11-27,137,Werder Bremen,Borussia Mönchengladbach,170257,Niclas Füllkrug,90,2,90,False,True,False
+ES1,401882789,2026-11-28,96,Alavés,Real Madrid,181757,Toni Martínez,22,0,22,False,False,False
+ES1,401882789,2026-11-28,96,Alavés,Real Madrid,374621,Ángel Pérez,61,0,61,False,False,False
+ES1,401882789,2026-11-28,86,Real Madrid,Alavés,231388,Kylian Mbappé,69,0,69,False,False,False
 ES1,401882790,2026-11-28,93,Athletic Club,Málaga,291616,Oihan Sancet,27,0,27,False,False,False
 ES1,401882790,2026-11-28,93,Athletic Club,Málaga,209579,Álex Berenguer,34,0,34,False,False,False
 ES1,401882790,2026-11-28,99,Málaga,Athletic Club,274971,Jens Cajuste,36,0,36,False,False,False
@@ -25792,7 +25795,37 @@ ES1,401882790,2026-11-28,93,Athletic Club,Málaga,312146,Nico Williams,38,0,38,F
 ES1,401882790,2026-11-28,93,Athletic Club,Málaga,362572,Hugo Rincón,44,0,44,False,False,False
 ES1,401882790,2026-11-28,99,Málaga,Athletic Club,373542,Adrián Niño,49,0,49,False,False,False
 ES1,401882790,2026-11-28,99,Málaga,Athletic Club,373542,Adrián Niño,82,0,82,False,False,False
+ES1,401882793,2026-11-28,1068,Atlético Madrid,Elche,166396,Alejandro Grimaldo,5,0,5,False,False,True
+ES1,401882793,2026-11-28,1068,Atlético Madrid,Elche,274197,Lee Kang-In,7,0,7,False,False,False
+ES1,401882793,2026-11-28,3751,Elche,Atlético Madrid,340677,Martim Neto,26,0,26,False,False,False
+ES1,401882793,2026-11-28,1068,Atlético Madrid,Elche,277206,Julián Álvarez,41,0,41,False,False,False
+ES1,401882793,2026-11-28,3751,Elche,Atlético Madrid,371608,Buba Sangaré,48,0,48,False,False,False
 ES1,401882796,2026-11-28,101,Rayo Vallecano,Real Betis,260740,Jorge de Frutos,72,0,72,False,False,False
+FR1,401876387,2026-11-28,160,Paris Saint-Germain,Lorient,379088,Senny Mayulu,32,0,32,False,False,False
+FR1,401876387,2026-11-28,160,Paris Saint-Germain,Lorient,229744,Ousmane Dembélé,67,0,67,False,False,False
+FR1,401876388,2026-11-28,2502,Nice,Troyes,255192,Youssouf Ndayishimiye,8,0,8,False,False,False
+FR1,401876388,2026-11-28,170,Troyes,Nice,346359,Mouhamed Diop,24,0,24,False,False,False
+FR1,401876388,2026-11-28,2502,Nice,Troyes,311118,Elye Wahi,36,0,36,False,False,False
+FR1,401876388,2026-11-28,2502,Nice,Troyes,311118,Elye Wahi,65,0,65,False,False,False
+FR1,401876388,2026-11-28,2502,Nice,Troyes,311118,Elye Wahi,69,0,69,False,False,False
+FR1,401876390,2026-11-28,2697,Le Mans,Lille,268720,Louis Mafouta,45,2,45,False,True,False
+FR1,401876390,2026-11-28,166,Lille,Le Mans,274277,Ayase Ueda,61,0,61,False,False,False
+FR1,401876390,2026-11-28,2697,Le Mans,Lille,232335,Antoine Rabillard,88,0,88,False,False,False
+FR1,401876391,2026-11-28,180,Strasbourg,Le Havre AC,362794,Conrad Harder,7,0,7,False,False,False
+FR1,401876391,2026-11-28,180,Strasbourg,Le Havre AC,303787,Sebastian Nanasi,58,0,58,False,False,False
+FR1,401876391,2026-11-28,180,Strasbourg,Le Havre AC,378491,Samir El Mourabet,88,0,88,False,False,False
+FR1,401876391,2026-11-28,3236,Le Havre AC,Strasbourg,399434,Sota Nakamura,90,0,90,False,False,False
+FR1,401876394,2026-11-28,7868,Angers,Lens,301262,Amine El Ouazzani,20,0,20,False,False,False
+FR1,401876394,2026-11-28,175,Lens,Angers,308246,Abdallah Sima,43,0,43,False,False,False
+FR1,401876394,2026-11-28,7868,Angers,Lens,301262,Amine El Ouazzani,48,0,48,False,False,False
+FR1,401876394,2026-11-28,175,Lens,Angers,308246,Abdallah Sima,64,0,64,False,False,False
+FR1,401876394,2026-11-28,175,Lens,Angers,308246,Abdallah Sima,70,0,70,False,False,False
+FR1,401876394,2026-11-28,175,Lens,Angers,308246,Abdallah Sima,76,0,76,False,False,False
+FR1,401876394,2026-11-28,175,Lens,Angers,308246,Abdallah Sima,81,0,81,False,False,False
+GB1,401878752,2026-11-28,362,Aston Villa,Ipswich Town,382839,Alysson,16,0,16,False,False,False
+GB1,401878752,2026-11-28,373,Ipswich Town,Aston Villa,322654,Emersonn,18,0,18,False,False,False
+GB1,401878752,2026-11-28,362,Aston Villa,Ipswich Town,301524,João Gomes,26,0,26,False,False,False
+GB1,401878752,2026-11-28,373,Ipswich Town,Aston Villa,283086,Leif Davis,56,0,56,False,False,False
 GB1,401879226,2026-11-28,337,Brentford,Manchester United,138924,Callum Wilson,19,0,19,False,False,False
 GB1,401879226,2026-11-28,337,Brentford,Manchester United,138924,Callum Wilson,32,0,32,False,False,False
 GB1,401879226,2026-11-28,337,Brentford,Manchester United,206173,Kristoffer Ajer,82,0,82,False,False,False
@@ -25800,6 +25833,13 @@ GB1,401879226,2026-11-28,337,Brentford,Manchester United,310958,Kevin Schade,90,
 GB1,401879227,2026-11-28,357,Leeds United,Coventry City,197717,Dominic Calvert-Lewin,40,0,40,False,False,False
 GB1,401879227,2026-11-28,357,Leeds United,Coventry City,251658,Sean Longstaff,45,0,45,False,False,False
 GB1,401879227,2026-11-28,357,Leeds United,Coventry City,251658,Sean Longstaff,66,0,66,False,False,False
+IT1,401874826,2026-11-28,112,Lazio,Torino,333311,Oliver Provstgaard,42,0,42,False,False,False
+IT1,401874826,2026-11-28,112,Lazio,Torino,291550,Gustav Isaksen,44,0,44,False,False,False
+IT1,401874826,2026-11-28,239,Torino,Lazio,213725,Ché Adams,62,0,62,False,False,False
+IT1,401874977,2026-11-28,110,Internazionale,Genoa,219713,Lautaro Martínez,29,0,29,False,False,False
+IT1,401874977,2026-11-28,110,Internazionale,Genoa,217331,Marcus Thuram,40,0,40,False,False,False
+IT1,401874977,2026-11-28,110,Internazionale,Genoa,341494,Petar Sucic,45,3,45,False,True,True
+IT1,401874977,2026-11-28,110,Internazionale,Genoa,217331,Marcus Thuram,54,0,54,False,False,False
 IT1,401875081,2026-11-28,4057,Frosinone,Parma,306390,Tomas Bobcek,55,0,55,False,False,False
 IT1,401875081,2026-11-28,4057,Frosinone,Parma,306390,Tomas Bobcek,61,0,61,False,False,False
 IT1,401875081,2026-11-28,4057,Frosinone,Parma,306390,Tomas Bobcek,79,0,79,False,False,False
@@ -25820,3 +25860,7 @@ L1,401884721,2026-11-28,122,FC Cologne,SV Elversberg,380795,Said El Mala,68,0,68
 L1,401884723,2026-11-28,598,1. FC Union Berlin,Mainz,170604,Janik Haberer,37,0,37,False,False,False
 L1,401884723,2026-11-28,2950,Mainz,1. FC Union Berlin,234376,Phillip Tietz,85,0,85,False,False,False
 L1,401884723,2026-11-28,2950,Mainz,1. FC Union Berlin,241297,Anthony Caci,90,2,90,False,True,False
+L1,401884726,2026-11-28,134,VfB Stuttgart,Eintracht Frankfurt,218714,Grischa Prömel,42,0,42,False,False,False
+L1,401884726,2026-11-28,125,Eintracht Frankfurt,VfB Stuttgart,305555,Ansgar Knauff,45,2,45,False,True,False
+L1,401884726,2026-11-28,134,VfB Stuttgart,Eintracht Frankfurt,332574,Luca Jaquez,53,0,53,False,False,False
+L1,401884726,2026-11-28,125,Eintracht Frankfurt,VfB Stuttgart,359793,Younes Ebnoutalib,62,0,62,False,False,False

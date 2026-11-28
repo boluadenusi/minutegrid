@@ -5,7 +5,7 @@ athlete_id,name,dob,team,competition_id
 178237,Jorge Salinas,2007-04-03,Racing Santander,ES1
 181582,Adrien Monfray,1990-12-20,Troyes,FR1
 182573,Steven Hall,2005-01-16,Brighton & Hove Albion,GB1
-184757,Jorge Castillo,2006-03-26,Atlético Madrid,ES1
+184757,Jorge Castillo,2006-05-23,Atlético Madrid,ES1
 186306,Mohamed Coulibaly,1988-08-07,AJ Auxerre,FR1
 190167,Maximilian Rohr,1995-06-27,SV Elversberg,L1
 198150,Matteo Pisseri,1991-11-21,Frosinone,IT1
@@ -151,6 +151,7 @@ athlete_id,name,dob,team,competition_id
 3140905,Lassana Simakha,,Troyes,FR1
 3141489,Nathanael James Kalembo,,Crystal Palace,GB1
 3143886,Adam Mouak,,Paris Saint-Germain,FR1
+3145295,Jannes Von Diczelski,,Hamburg SV,L1
 3145436,Milton Agustín Pereyra,,Napoli,IT1
 3145437,Samir Said Haribou,,Lorient,FR1
 3145596,Youssef Khoudda,,AJ Auxerre,FR1
