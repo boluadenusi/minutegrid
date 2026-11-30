@@ -25866,14 +25866,36 @@ L1,401884726,2026-11-28,134,VfB Stuttgart,Eintracht Frankfurt,332574,Luca Jaquez
 L1,401884726,2026-11-28,125,Eintracht Frankfurt,VfB Stuttgart,359793,Younes Ebnoutalib,62,0,62,False,False,False
 ES1,401882787,2026-11-29,97,Osasuna,Valencia,178328,Rubén García,63,0,63,False,False,False
 ES1,401882787,2026-11-29,94,Valencia,Osasuna,267477,Hugo Duro,74,0,74,False,False,False
+ES1,401882788,2026-11-29,243,Sevilla,Real Sociedad,288900,Felix Correia,2,0,2,False,False,False
+ES1,401882788,2026-11-29,243,Sevilla,Real Sociedad,259513,Rubén Vargas,37,0,37,False,False,False
+ES1,401882788,2026-11-29,89,Real Sociedad,Sevilla,306263,Luka Sucic,49,0,49,False,False,False
+ES1,401882788,2026-11-29,243,Sevilla,Real Sociedad,277307,Youssouf Fofana,84,0,84,False,False,False
+ES1,401882788,2026-11-29,243,Sevilla,Real Sociedad,365821,Isaac Romero,90,6,90,False,True,False
+ES1,401882788,2026-11-29,89,Real Sociedad,Sevilla,387496,Daniel Díaz,90,0,90,False,False,False
 ES1,401882794,2026-11-29,83,Barcelona,Deportivo,362150,Lamine Yamal,2,0,2,False,False,False
 ES1,401882794,2026-11-29,90,Deportivo,Barcelona,122260,Pierre-Emerick Aubameyang,9,0,9,False,False,False
 ES1,401882794,2026-11-29,83,Barcelona,Deportivo,227765,Dani Olmo,20,0,20,False,False,False
 ES1,401882794,2026-11-29,83,Barcelona,Deportivo,231050,Raphinha,50,0,50,False,False,False
 ES1,401882794,2026-11-29,83,Barcelona,Deportivo,231050,Raphinha,83,0,83,False,False,False
 ES1,401882794,2026-11-29,83,Barcelona,Deportivo,231050,Raphinha,90,1,90,False,True,False
+ES1,401882795,2026-11-29,102,Villarreal,Celta Vigo,300002,Georges Mikautadze,3,0,3,False,False,True
+ES1,401882795,2026-11-29,85,Celta Vigo,Villarreal,279904,Ferran Jutglà,30,0,30,False,False,False
+ES1,401882795,2026-11-29,102,Villarreal,Celta Vigo,300002,Georges Mikautadze,54,0,54,False,False,False
+FR1,401876386,2026-11-29,179,Toulouse,Stade Rennais,399428,Sion Oppong,2,0,2,False,False,False
+FR1,401876386,2026-11-29,179,Toulouse,Stade Rennais,306664,Casper Tengstedt,21,0,21,False,False,True
+FR1,401876386,2026-11-29,179,Toulouse,Stade Rennais,362777,Thomas Jørgensen,63,0,63,False,False,False
+FR1,401876386,2026-11-29,169,Stade Rennais,Toulouse,323850,Esteban Lepaul,90,5,90,False,True,False
+FR1,401876386,2026-11-29,169,Stade Rennais,Toulouse,323850,Esteban Lepaul,90,12,90,False,True,True
+FR1,401876389,2026-11-29,167,Lyon,AS Monaco,265953,Keito Nakamura,15,0,15,False,False,False
+FR1,401876389,2026-11-29,174,AS Monaco,Lyon,318389,Matthis Abline,23,0,23,False,False,False
+FR1,401876389,2026-11-29,174,AS Monaco,Lyon,310640,Vanderson,71,0,71,False,False,False
+FR1,401876389,2026-11-29,174,AS Monaco,Lyon,282643,Folarin Balogun,90,10,90,False,True,False
 FR1,401876393,2026-11-29,176,Marseille,AJ Auxerre,259743,Amine Gouiri,5,0,5,False,False,False
 FR1,401876393,2026-11-29,176,Marseille,AJ Auxerre,289114,Igor Paixão,45,4,45,False,True,True
+GB1,401878753,2026-11-29,382,Manchester City,Arsenal,253989,Erling Haaland,34,0,34,False,False,False
+GB1,401878753,2026-11-29,359,Arsenal,Manchester City,231182,Kai Havertz,40,0,40,False,False,False
+GB1,401878753,2026-11-29,382,Manchester City,Arsenal,285450,Enzo Fernández,48,0,48,False,False,False
+GB1,401878753,2026-11-29,359,Arsenal,Manchester City,282716,Jurriën Timber,83,0,83,False,False,False
 GB1,401879224,2026-11-29,367,Tottenham Hotspur,Sunderland,194450,James Maddison,35,0,35,False,False,False
 GB1,401879224,2026-11-29,367,Tottenham Hotspur,Sunderland,194450,James Maddison,70,0,70,False,False,False
 GB1,401879228,2026-11-29,349,AFC Bournemouth,Fulham,243364,Marcus Tavernier,21,0,21,False,False,False
@@ -25886,8 +25908,22 @@ GB1,401879230,2026-11-29,306,Hull City,Crystal Palace,249851,Regan Slater,80,0,8
 GB1,401879230,2026-11-29,384,Crystal Palace,Hull City,252747,Jørgen Strand Larsen,90,0,90,False,False,False
 GB1,401879230,2026-11-29,384,Crystal Palace,Hull City,333419,Adam Wharton,90,5,90,False,True,False
 GB1,401879231,2026-11-29,361,Newcastle United,Brighton & Hove Albion,243386,Harvey Barnes,8,0,8,False,False,True
+IT1,401874769,2026-11-29,104,AS Roma,Monza,259481,Donyell Malen,12,0,12,False,False,False
+IT1,401874769,2026-11-29,104,AS Roma,Monza,323974,Matìas Soulè,24,0,24,False,False,False
+IT1,401874769,2026-11-29,104,AS Roma,Monza,323974,Matìas Soulè,36,0,36,False,False,False
+IT1,401874769,2026-11-29,104,AS Roma,Monza,250284,Santiago Castro,90,1,90,False,True,False
+IT1,401874994,2026-11-29,2572,Como,Juventus,337970,Nico Paz,45,1,45,False,True,False
+IT1,401874994,2026-11-29,2572,Como,Juventus,262071,Tasos Douvikas,63,0,63,False,False,False
+IT1,401874994,2026-11-29,2572,Como,Juventus,262071,Tasos Douvikas,80,0,80,False,False,False
 IT1,401875031,2026-11-29,118,Udinese,Fiorentina,219725,Sandi Lovric,8,0,8,False,False,False
 L1,401884724,2026-11-29,126,SC Freiburg,RB Leipzig,310883,Igor Matanovic,11,0,11,False,False,False
 L1,401884724,2026-11-29,126,SC Freiburg,RB Leipzig,214203,Maximilian Eggestein,43,0,43,False,False,True
 L1,401884724,2026-11-29,11420,RB Leipzig,SC Freiburg,222176,Christopher Nkunku,53,0,53,False,False,True
 L1,401884724,2026-11-29,11420,RB Leipzig,SC Freiburg,274897,Christoph Baumgartner,90,3,90,False,True,False
+L1,401884725,2026-11-29,3841,FC Augsburg,TSG Hoffenheim,266657,Yannik Keitel,12,0,12,False,False,False
+L1,401884725,2026-11-29,3841,FC Augsburg,TSG Hoffenheim,308908,Fabian Rieder,23,0,23,False,False,False
+L1,401884725,2026-11-29,3841,FC Augsburg,TSG Hoffenheim,207623,Marius Wolf,34,0,34,False,False,False
+L1,401884725,2026-11-29,3841,FC Augsburg,TSG Hoffenheim,370703,Juma Bah,45,7,45,False,True,False
+L1,401884727,2026-11-29,124,Borussia Dortmund,Bayer Leverkusen,281122,Felix Nmecha,8,0,8,False,False,False
+L1,401884727,2026-11-29,131,Bayer Leverkusen,Borussia Dortmund,212330,Patrik Schick,69,0,69,False,False,False
+L1,401884727,2026-11-29,131,Bayer Leverkusen,Borussia Dortmund,364080,Ezequiel Fernández,80,0,80,False,False,False
