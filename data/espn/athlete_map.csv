@@ -2028,6 +2028,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 360062,743384,date of birth + name,Chemsdine Talbi,Chemsdine Talbi,2026-11-18
 360096,948169,date of birth + name,Ryunosuke Sato,Ryunosuke Sato,2026-11-18
 360149,998101,date of birth + name,Alex Tóth,Alex Tóth,2026-11-18
+360178,915258,date of birth + name,Kazunari Kita,Kazunari Kita,2026-12-02
 360207,1118347,date of birth + name,Juan David Arizala,Juan Arizala,2026-11-18
 360235,813137,date of birth + name,Niccolò Pisilli,Niccolò Pisilli,2026-11-18
 360714,412758,date of birth + name,Giorgi Kvernadze,Giorgi Kvernadze,2026-11-18
@@ -2172,6 +2173,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 375371,1073748,date of birth + name,Kacper Potulski,Kacper Potulski,2026-11-18
 375514,1064105,date of birth + name,Miguel Sierra,Miguel Sierra,2026-11-18
 376056,1058520,date of birth + name,Otto Stange,Otto Stange,2026-11-18
+376070,945760,date of birth + name,Carlos Ballestero,Carlos Ballestero,2026-12-02
 376147,1076815,club + name,Javi Rodríguez,Javi Rodríguez,2026-11-18
 376156,1064538,date of birth + name,Ali Houary,Ali Houary,2026-11-18
 376208,1000135,date of birth + name,Joselu Pérez,Joselu Pérez,2026-11-18
