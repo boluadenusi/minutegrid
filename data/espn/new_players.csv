@@ -33,6 +33,7 @@ athlete_id,name,dob,team,competition_id
 3098291,Sean Dulic,,TSG Hoffenheim,L1
 3098337,Clemens Lippmann,,SC Paderborn 07,L1
 3098553,Marcelo Vaz,,Genoa,IT1
+3099485,Ettore Broggian,,Como,IT1
 3099527,Dennis Beldenti,,Fiorentina,IT1
 3099569,Hjalte Morel Lærke,,Lecce,IT1
 3099574,Juan Tiago Esteban Poller,,TSG Hoffenheim,L1
@@ -124,7 +125,7 @@ athlete_id,name,dob,team,competition_id
 3129043,Marc Santos Gavilán,,Levante,ES1
 3129044,Ihor Galdin,,Levante,ES1
 3129045,Alberto Calatrava Ragull,,Levante,ES1
-3129214,Yacouba Koné,,Troyes,FR1
+3129214,Yacouba Kone,,Troyes,FR1
 3129326,Aldiyar Nurgali,,Levante,ES1
 3129530,Dexter Oliver,,Manchester City,GB1
 3129533,Gabriel Kulla,,Sassuolo,IT1
@@ -212,6 +213,7 @@ athlete_id,name,dob,team,competition_id
 377481,Luis Seifert,2004-01-26,SV Elversberg,L1
 377899,Joseph Kalulu Kyatengwa,2004-11-29,Angers,FR1
 379070,Rayan Mandengue,2006-01-06,AJ Auxerre,FR1
+379897,George Pickford,2007-02-06,Everton,GB1
 380963,Sebastian Williams,2007-01-10,Crystal Palace,GB1
 381055,Daniel Armer,2007-10-23,Manchester United,GB1
 383070,Justin Lerma,2008-05-05,Borussia Dortmund,L1
@@ -238,6 +240,7 @@ athlete_id,name,dob,team,competition_id
 394309,Laro Gómez,2006-10-16,Racing Santander,ES1
 394885,Álvaro De Pablo,2002-08-07,Real Betis,ES1
 394958,Curro Burgos,2004-05-30,Getafe,ES1
+395577,Albert García,2004-12-31,Villarreal,ES1
 395890,Joshua Lambie,2007-11-16,Liverpool,GB1
 397317,Théo Eyoum,2002-01-07,Le Mans,FR1
 397327,Martin Rossignol,2003-11-03,Le Mans,FR1
