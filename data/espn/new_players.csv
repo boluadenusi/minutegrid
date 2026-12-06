@@ -38,6 +38,7 @@ athlete_id,name,dob,team,competition_id
 3099569,Hjalte Morel Lærke,,Lecce,IT1
 3099574,Juan Tiago Esteban Poller,,TSG Hoffenheim,L1
 3099575,Jykese Fields,,TSG Hoffenheim,L1
+3099648,Luis Magnus Stapelmann,,FC Cologne,L1
 3100710,Darwin Kaan Soylu,,Werder Bremen,L1
 3100741,Noé Poillion,,Brest,FR1
 3100788,Hugo Pérez Sañudo,,Racing Santander,ES1
@@ -208,7 +209,6 @@ athlete_id,name,dob,team,competition_id
 371806,Tjark Scheller,2002-01-12,SC Paderborn 07,L1
 375392,Martín Ochoa,2004-12-20,Deportivo,ES1
 375400,Mohamed Hamdoune,2004-05-24,Getafe,ES1
-376050,Bradley Slade,,Fulham,GB1
 376166,Rafa Garrido,2004-11-09,Málaga,ES1
 377387,Mandjou Camara,2005-11-04,AS Roma,IT1
 377481,Luis Seifert,2004-01-26,SV Elversberg,L1
@@ -235,6 +235,7 @@ athlete_id,name,dob,team,competition_id
 388803,Beñat Gerenabarrena,2003-03-29,Athletic Club,ES1
 389448,Matia Barzic,2004-05-31,Elche,ES1
 392052,Harvey Foster,2007-02-22,Everton,GB1
+392475,Louis Moussier,2006-04-05,Le Havre AC,FR1
 392697,Macauley Zepa,2008-07-07,Fulham,GB1
 393424,Theo Julienne,2008-01-11,Arsenal,GB1
 393721,Harold Voyer,1997-03-26,Le Mans,FR1
@@ -315,6 +316,7 @@ athlete_id,name,dob,team,competition_id
 413818,Simone Lontani,2008-01-18,Parma,IT1
 413819,Francesco Cereser,2008-01-05,Torino,IT1
 413855,Max-Edgar Chabot,2008-04-01,Manchester City,GB1
+413887,Grady Mcdonnell,2008-02-17,Nottingham Forest,GB1
 414075,Andrés Vallecillo,2006-02-21,Racing Santander,ES1
 414116,Kyran Thompson,2009-09-06,Newcastle United,GB1
 414161,Ale Gomes,2008-02-14,Venezia,IT1
