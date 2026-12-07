@@ -26225,7 +26225,7 @@ IT1,401875023,2026-12-05,110,Internazionale,Frosinone,362674,Pio Esposito,73,0,7
 IT1,401875023,2026-12-05,110,Internazionale,Frosinone,286369,Luis Henrique,90,0,90,False,False,False
 IT1,401875023,2026-12-05,110,Internazionale,Frosinone,362674,Pio Esposito,90,1,90,False,True,False
 L1,401884712,2026-12-05,127,Hamburg SV,1. FC Union Berlin,88865,Fabio Vieira,17,0,17,False,False,True
-L1,401884712,2026-12-05,598,1. FC Union Berlin,Hamburg SV,341441,Andrej Ilić,20,0,20,False,False,False
+L1,401884712,2026-12-05,598,1. FC Union Berlin,Hamburg SV,341441,Andrej Ilic,20,0,20,False,False,False
 L1,401884712,2026-12-05,127,Hamburg SV,1. FC Union Berlin,284835,Nicolás Capaldo,90,2,90,False,True,False
 L1,401884714,2026-12-05,137,Werder Bremen,Eintracht Frankfurt,399865,Mick Schmetgens,20,0,20,False,False,False
 L1,401884714,2026-12-05,125,Eintracht Frankfurt,Werder Bremen,337306,Farès Chaïbi,64,0,64,False,False,False
@@ -26308,3 +26308,22 @@ L1,401884710,2026-12-06,134,VfB Stuttgart,SV Elversberg,273300,Deniz Undav,74,0,
 L1,401884710,2026-12-06,134,VfB Stuttgart,SV Elversberg,345905,Dzenan Pejcinovic,76,0,76,False,False,False
 L1,401884710,2026-12-06,10388,SV Elversberg,VfB Stuttgart,321061,Lasse Günther,79,0,79,False,False,False
 L1,401884711,2026-12-06,124,Borussia Dortmund,Schalke 04,186381,Serhou Guirassy,19,0,19,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,259513,Rubén Vargas,8,0,8,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,222037,Gabriel Suazo,30,0,30,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,277307,Youssouf Fofana,50,0,50,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,259513,Rubén Vargas,68,0,68,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,347359,Peque,81,0,81,False,False,False
+ES1,401882778,2026-12-07,243,Sevilla,Málaga,365821,Isaac Romero,85,0,85,False,False,False
+FAC,401933801,2026-12-07,340,Notts County,Guiseley,346474,Luka Smyth,4,0,4,False,False,False
+FAC,401933801,2026-12-07,340,Notts County,Guiseley,346474,Luka Smyth,22,0,22,False,False,False
+FAC,401933801,2026-12-07,340,Notts County,Guiseley,371700,Hindolo Mustapha,35,0,35,False,False,False
+FAC,401933801,2026-12-07,2588,Guiseley,Notts County,3145969,Cameron Harry Wilson,51,0,51,False,False,True
+FAC,401933801,2026-12-07,2588,Guiseley,Notts County,3145969,Cameron Harry Wilson,58,0,58,False,False,True
+FAC,401933801,2026-12-07,340,Notts County,Guiseley,330601,Lucas Ness,62,0,62,False,False,False
+IT1,401875011,2026-12-07,3997,Sassuolo,Venezia,283375,Kieron Bowie,11,0,11,False,False,False
+IT1,401875011,2026-12-07,17530,Venezia,Sassuolo,286317,Andrea Adorante,48,0,48,False,False,False
+IT1,401875011,2026-12-07,17530,Venezia,Sassuolo,286317,Andrea Adorante,73,0,73,False,False,False
+IT1,401875107,2026-12-07,2925,Cagliari,Fiorentina,272745,Michel Adopo,14,0,14,False,False,False
+IT1,401875107,2026-12-07,109,Fiorentina,Cagliari,312757,Mateo Pellegrino,39,0,39,False,False,False
+IT1,401875107,2026-12-07,109,Fiorentina,Cagliari,312757,Mateo Pellegrino,44,0,44,False,False,False
+IT1,401875107,2026-12-07,109,Fiorentina,Cagliari,386989,Christ Inao Oulaï,90,2,90,False,True,False
