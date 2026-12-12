@@ -66,6 +66,7 @@ athlete_id,name,dob,team,competition_id
 3110513,Juani,,Málaga,ES1
 3110515,Otu Junior,,Málaga,ES1
 3111010,Tom Proctor,,Sunderland,GB1
+3111011,Archie Lightfoot,,Sunderland,GB1
 3111131,Tristan Spranger,,TSG Hoffenheim,L1
 3111134,Oskar Hencke,,TSG Hoffenheim,L1
 3111135,Lion Wagenbach,,TSG Hoffenheim,L1
@@ -387,3 +388,7 @@ athlete_id,name,dob,team,competition_id
 5335014,Niccolò Turnone,,Fiorentina,IT1
 5335050,Adrián Francisco Pérez Monreal,,Sevilla,ES1
 5335148,Fabio Pandolfi,,AC Milan,IT1
+5336096,Florian Truffert,,Stade Rennais,FR1
+5336097,Ruben Cédric Maurice Lomet,,Stade Rennais,FR1
+5336098,Noé Le Page,,Stade Rennais,FR1
+5336099,Harold Ikenna William,,AFC Bournemouth,GB1
