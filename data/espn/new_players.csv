@@ -76,6 +76,7 @@ athlete_id,name,dob,team,competition_id
 3113344,Mekhi Anthony Gray,,1. FC Union Berlin,L1
 3113346,Elias Etringer,,SV Elversberg,L1
 3114409,Jonathan Friemel,,FC Cologne,L1
+3114410,Nilas Kossi Henriksen Yacubi,,FC Cologne,L1
 3114443,Thomas Pompei,,Atalanta,IT1
 3114554,Assad Kotya-Fofana,,FC Cologne,L1
 3114681,Mateo Zelic,,SC Freiburg,L1
@@ -128,7 +129,8 @@ athlete_id,name,dob,team,competition_id
 3129043,Marc Santos Gavilán,,Levante,ES1
 3129044,Ihor Galdin,,Levante,ES1
 3129045,Alberto Calatrava Ragull,,Levante,ES1
-3129214,Yacouba Kone,,Troyes,FR1
+3129126,Afner Bernardinho Cá,,Newcastle United,GB1
+3129214,Yacouba Koné,,Troyes,FR1
 3129326,Aldiyar Nurgali,,Levante,ES1
 3129530,Dexter Oliver,,Manchester City,GB1
 3129533,Gabriel Kulla,,Sassuolo,IT1
@@ -159,6 +161,7 @@ athlete_id,name,dob,team,competition_id
 3140905,Lassana Simakha,,Troyes,FR1
 3141489,Nathanael James Kalembo,,Crystal Palace,GB1
 3143886,Adam Mouak,,Paris Saint-Germain,FR1
+3144231,Yanis Kharbouch,,Troyes,FR1
 3144401,Alejandro Mínguez Navarro,,Elche,ES1
 3145295,Jannes Von Diczelski,,Hamburg SV,L1
 3145436,Milton Agustín Pereyra,,Napoli,IT1
@@ -184,7 +187,7 @@ athlete_id,name,dob,team,competition_id
 343990,Enzo Leopold,2000-07-23,Borussia Mönchengladbach,L1
 344518,Augustin Delbecque,2002-02-03,Le Mans,FR1
 345106,Calvin Brackelmann,1999-08-22,FC Augsburg,L1
-346359,Mouhamed Diop,2001-04-17,Troyes,FR1
+346359,Mouhamed Diop,2000-09-30,Troyes,FR1
 346596,Raphael Kofler,2005-04-26,Cagliari,IT1
 346913,Darryl Ombang,2005-07-11,Leeds United,GB1
 346974,Gabriele Bracaglia,2003-07-19,Frosinone,IT1
@@ -392,3 +395,4 @@ athlete_id,name,dob,team,competition_id
 5336097,Ruben Cédric Maurice Lomet,,Stade Rennais,FR1
 5336098,Noé Le Page,,Stade Rennais,FR1
 5336099,Harold Ikenna William,,AFC Bournemouth,GB1
+5336530,Ebroni Gnoan,,Le Havre AC,FR1
