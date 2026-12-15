@@ -45,7 +45,7 @@ athlete_id,name,dob,team,competition_id
 3100788,Hugo Pérez Sañudo,,Racing Santander,ES1
 3100792,Frank Germain Jonathan Miller,,Celta Vigo,ES1
 3100794,Enrique Ribes,,Celta Vigo,ES1
-3101324,Nizar El Jmili Ben Hamou,,Villarreal,ES1
+3101324,Nizar El Jmili,,Villarreal,ES1
 3101325,Cheikh Ahmad Tidiane Thiam,,Villarreal,ES1
 3101327,Sebastián Salazar Trujillo,,Getafe,ES1
 3101339,César Bonafé Ceita,,Villarreal,ES1
@@ -389,7 +389,6 @@ athlete_id,name,dob,team,competition_id
 5334546,Loïc Tiamuna Lubaki,,AS Monaco,FR1
 5334547,Melvin Gomes Da Veiga,,AS Monaco,FR1
 5335014,Niccolò Turnone,,Fiorentina,IT1
-5335050,Adrián Francisco Pérez Monreal,,Sevilla,ES1
 5335148,Fabio Pandolfi,,AC Milan,IT1
 5336096,Florian Truffert,,Stade Rennais,FR1
 5336097,Ruben Cédric Maurice Lomet,,Stade Rennais,FR1
