@@ -2450,6 +2450,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 408146,1078784,date of birth + name,Giulio Vinciati,Giulio Vinciati,2026-11-18
 408251,1200427,date of birth + name,Alexis Vossah,Alexis Vossah,2026-11-18
 408252,1075583,date of birth + name,Seny Koumbassa,Seny Koumbassa,2026-11-18
+408254,1085624,date of birth + name,Frédéric Efuele Ngoyala,Frédéric Efuele Ngoyala,2026-12-17
 408255,1085625,date of birth + name,Gaetan Bakhouche,Gaëtan Bakhouche Piernas,2026-11-18
 408345,1187942,date of birth + name,Khalis Merah,Khalis Merah,2026-11-18
 408358,1190577,date of birth + name,Thomas Sajous,Thomas Sajous,2026-11-18
@@ -2469,6 +2470,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 409263,1010856,date of birth + name,Ryan Rodin,Ryan Rodin,2026-11-18
 409289,1384911,date of birth + name,Samu Becerra,Samu Becerra,2026-11-18
 409371,1175298,date of birth + name,Emanuele Lulli,Emanuele Lulli,2026-11-18
+409379,1186663,date of birth + name,Thibaud-Dorian Garondo,Thibaud Garondo,2026-12-17
 409380,1254646,date of birth + name,Aimar Blázquez,Aimar Blázquez,2026-11-18
 409383,1371830,club + name,Nacho Pérez,Nacho Pérez,2026-11-18
 409475,1065440,date of birth + name,Mauro Echegoyen,Mauro Echegoyen,2026-11-18
@@ -2567,6 +2569,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 419946,1032924,date of birth + name,Mats Heitmann,Mats Heitmann,2026-11-18
 419966,1320205,date of birth + name,Giacomo Giacomone,Giacomo Giacomone,2026-11-23
 420443,1154003,date of birth + name,Adama Timera,Adama Timera,2026-11-18
+420468,1273022,date of birth + name,Adam El Ouali,Adam El Ouali,2026-12-17
 421310,1250522,date of birth + shared name word,Javier Morcillo,Javi Morcillo,2026-11-18
 421471,970683,date of birth + name,Piotr Pardel,Piotr Pardel,2026-11-27
 421472,962154,date of birth + name,Albert Navarro,Albert Navarro,2026-11-18

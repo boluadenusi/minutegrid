@@ -95,8 +95,10 @@ athlete_id,name,dob,team,competition_id
 3117407,Alexis Ciria,,Real Madrid,ES1
 3117410,Jacobo Ortega Conde,,Strasbourg,FR1
 3118047,Brando Mazzeo,,Fiorentina,IT1
+3119347,Xabi Campos Pinilla,,Deportivo,ES1
 3121265,Enzo Monchatre,,Brest,FR1
 3121500,Grady Makiobo Makiobo,,Juventus,IT1
+3121651,Axel Koukaba,,Paris Saint-Germain,FR1
 3121652,Younes Idder,,Paris Saint-Germain,FR1
 3121757,Marcos Pachón Sánchez,,Getafe,ES1
 3121766,Ibrahima Danfakha Keita,,Getafe,ES1
@@ -150,6 +152,7 @@ athlete_id,name,dob,team,competition_id
 3132863,Matthew Charles Compton,,Ipswich Town,GB1
 3133661,Jesús Acuña Míguez,,Sevilla,ES1
 3135995,Djelan Morana,,Nice,FR1
+3136427,Hugo Guijarro Parreño,,Valencia,ES1
 3138825,Claudio Pugliese,,Napoli,IT1
 3139134,Víctor Mullerat Tomas,,Espanyol,ES1
 3139280,Mady Macalou Soumano,,Getafe,ES1
@@ -279,7 +282,6 @@ athlete_id,name,dob,team,competition_id
 403839,Léo-Paul Bouyer,2008-08-14,AC Milan,IT1
 403843,Emmanuel Mbemba,2008-03-20,Paris FC,FR1
 403898,Mathieu Nguefack,2008-05-14,Borussia Mönchengladbach,L1
-403982,Hermann Diandaga,2008-01-08,Strasbourg,FR1
 403998,Christ Batola,2009-06-03,Troyes,FR1
 404034,Destiny Elimoghale,2009-04-23,Juventus,IT1
 404143,Gil Neves,2008-02-09,FC Cologne,L1
@@ -300,6 +302,7 @@ athlete_id,name,dob,team,competition_id
 408779,Roman Murcy,2006-02-23,Troyes,FR1
 408780,Anis Ouzenadji,2006-11-04,Troyes,FR1
 409108,Niklas Mohr,2004-07-23,SC Paderborn 07,L1
+409214,Darris Zema,2007-05-20,Toulouse,FR1
 409310,Owen Asemota,2008-04-12,Aston Villa,GB1
 409318,Sergio Martínez,2007-05-15,Real Madrid,ES1
 409565,Aljaz Strajnar,2007-08-16,Monza,IT1
@@ -395,3 +398,4 @@ athlete_id,name,dob,team,competition_id
 5336098,Noé Le Page,,Stade Rennais,FR1
 5336099,Harold Ikenna William,,AFC Bournemouth,GB1
 5336530,Ebroni Gnoan,,Le Havre AC,FR1
+5337579,Wassim Dardake,,Toulouse,FR1
