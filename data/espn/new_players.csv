@@ -220,12 +220,14 @@ athlete_id,name,dob,team,competition_id
 376166,Rafa Garrido,2004-11-09,Málaga,ES1
 377387,Mandjou Camara,2005-11-04,AS Roma,IT1
 377481,Luis Seifert,2004-01-26,SV Elversberg,L1
+377495,Ibrahim Traoré,2006-03-12,Troyes,FR1
 377899,Joseph Kalulu Kyatengwa,2004-11-29,Angers,FR1
 379070,Rayan Mandengue,2006-01-06,AJ Auxerre,FR1
 380963,Sebastian Williams,2007-01-10,Crystal Palace,GB1
 381055,Daniel Armer,2007-10-23,Manchester United,GB1
 383070,Justin Lerma,2008-05-05,Borussia Dortmund,L1
 384168,Jesús Martínez,2004-02-08,Getafe,ES1
+384575,Oscar Naasei Oppong,2005-02-24,Real Madrid,ES1
 385000,Christ Tapé,2006-03-02,Toulouse,FR1
 385593,Vakho Salia,2007-08-30,Newcastle United,GB1
 386387,Merwan Ifnaoui,1998-10-22,Troyes,FR1
@@ -269,6 +271,7 @@ athlete_id,name,dob,team,competition_id
 400750,Josh Ogunnaike,2008-04-04,Arsenal,GB1
 401325,Tristan Zobel,2003-10-04,SC Paderborn 07,L1
 401421,Alejandro Postigo,2006-01-01,Real Betis,ES1
+401431,Tate Ferdinand,,Brighton & Hove Albion,GB1
 403400,Mert Can Ayhan,2006-09-08,Schalke 04,L1
 403575,Brian Fariñas,2006-02-09,Barcelona,ES1
 403576,Iker Rodríguez,2008-02-22,Barcelona,ES1
@@ -343,6 +346,7 @@ athlete_id,name,dob,team,competition_id
 416511,Jordi Pesquer,2009-01-26,Barcelona,ES1
 416515,Mathis Mout,2007-08-06,Monza,IT1
 417336,Raif Adam,2005-09-07,SV Elversberg,L1
+418384,Ángel Carvajal,2004-03-19,Real Madrid,ES1
 418536,Adil Bourabaa,2004-11-30,Le Mans,FR1
 418769,Michael Mills,2009-02-18,Newcastle United,GB1
 418840,Samuel Wiafe,2008-06-22,Genoa,IT1
