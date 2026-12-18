@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import { usePressOutside } from "@/lib/hooks/use-press-outside";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import type { PlayerData } from "@/lib/data";
@@ -149,6 +150,9 @@ export default function CompareView({ initialA, initialB }: CompareViewProps) {
   const nameA = a ? surname(a.name) : "A";
   const nameB = b ? surname(b.name) : "B";
   const selected = comparison && minute ? comparison.minutes[minute - 1] : null;
+  const gridRef = useRef<HTMLDivElement>(null);
+  const detailRef = useRef<HTMLDivElement>(null);
+  usePressOutside([gridRef, detailRef], () => setMinute(null), minute !== null);
 
   return (
     <main className="mx-auto max-w-3xl space-y-6 px-4 py-8">
@@ -177,7 +181,7 @@ export default function CompareView({ initialA, initialB }: CompareViewProps) {
             <li><span className="compare-swatch compare-cell-none" aria-hidden="true" />Neither <strong>{comparison.neither.length}</strong></li>
           </ul>
 
-          <div className="compare-grid" role="group" aria-label="Minutes 1 to 90">
+          <div ref={gridRef} className="compare-grid" role="group" aria-label="Minutes 1 to 90">
             {comparison.minutes.map((cell) => (
               <button
                 key={cell.minute}
@@ -195,7 +199,7 @@ export default function CompareView({ initialA, initialB }: CompareViewProps) {
           <p className="text-xs text-tone-500">Minutes 45 and 90 include added time. Select a minute to see both players&apos; goals.</p>
 
           {selected && (
-            <div className="compare-detail" aria-live="polite">
+            <div ref={detailRef} className="compare-detail" aria-live="polite">
               <h3 className="text-base font-semibold text-foreground">
                 Minute {selected.minute} · {OWNER_TEXT[selected.owner](nameA, nameB)}
               </h3>

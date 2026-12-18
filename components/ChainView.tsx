@@ -1,6 +1,6 @@
 "use client";
 
-import type { CSSProperties } from "react";
+import type { CSSProperties, Ref } from "react";
 import type { Chain } from "@/lib/chains";
 import { chainLinkGeometry } from "@/lib/chain-geometry";
 import { heatLevel } from "@/lib/heat";
@@ -8,7 +8,10 @@ import { heatLevel } from "@/lib/heat";
 interface ChainViewProps {
   counts: Record<string, number>;
   chains: Chain[];
-  selectedMinute: number;
+  /** pinned minute, or null when nothing is selected */
+  selectedMinute: number | null;
+  /** the board: presses outside it deselect */
+  ref?: Ref<HTMLDivElement>;
   activeMinute: number | null;
   onSelectMinute: (minute: number) => void;
   onActiveMinute: (minute: number | null) => void;
@@ -20,7 +23,7 @@ interface ChainViewProps {
 
 export default function ChainView({
   counts, chains, selectedMinute, activeMinute, onSelectMinute, onActiveMinute,
-  isMorphed, isCrossFading, gapsClosed = {},
+  isMorphed, isCrossFading, gapsClosed = {}, ref,
 }: ChainViewProps) {
   const activeChain = chains.find(
     (chain) => activeMinute !== null && activeMinute >= chain.start && activeMinute <= chain.end
@@ -42,10 +45,9 @@ export default function ChainView({
   return (
     <section aria-label="Scoring chains">
       <p className="mb-3 text-xs text-tone-400">
-        Select a minute to move the playhead. Highlight a node to explore its chain.
+        Select a minute to see its goals and highlight its chain.
       </p>
-      <div className="chain-scroll" role="region" aria-label="Scoring chains; scroll horizontally to see all minutes" tabIndex={0}>
-      <div className={`chain-board ${isMorphed ? "chain-board-morphed" : ""}`}>
+      <div ref={ref} className={`chain-board ${isMorphed ? "chain-board-morphed" : ""}`}>
         <svg className={`chain-links ${isCrossFading ? "chain-links-fading" : ""}`} viewBox="0 0 600 540" aria-hidden="true">
           <defs>
             <marker id="chain-arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" markerUnits="userSpaceOnUse" orient="auto">
@@ -95,7 +97,6 @@ export default function ChainView({
             );
           })}
         </div>
-      </div>
       </div>
       <p className="mt-3 text-xs text-tone-500">+ Minutes 45 and 90 include added time. Dashed nodes are gaps.
         {Object.keys(gapsClosed).length > 0 && " A dot marks a gap closed by a goal since the last Transfermarkt update."}</p>

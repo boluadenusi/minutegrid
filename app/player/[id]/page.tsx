@@ -46,5 +46,5 @@ export default async function PlayerPage({ params, searchParams }: Props) {
   if (!player) notFound();
 
   const initialMinute = getInitialMinute(minute);
-  return <PlayerView initialPlayer={player} initialMinute={initialMinute} />;
+  return <PlayerView initialPlayer={player} initialMinute={initialMinute} linkedMinute={minute !== undefined} />;
 }

@@ -118,23 +118,22 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; }
   }
 }
 
-.chain-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
-.chain-scroll:focus-visible { outline: 2px solid var(--foreground); outline-offset: 2px; }
-.chain-board { position: relative; width: 600px; margin-inline: auto; }
-.chain-nodes { display: grid; grid-template-columns: repeat(10, 60px); }
-.chain-cell { width: 60px; height: 60px; display: grid; place-items: center; transition: opacity 200ms; }
+/* Scales to fit its container; the SVG viewBox (600x540) scales with it. */
+.chain-board { position: relative; width: 100%; max-width: 600px; margin-inline: auto; container-type: inline-size; }
+.chain-nodes { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); }
+.chain-cell { aspect-ratio: 1; display: grid; place-items: center; transition: opacity 200ms; }
 .chain-links { position: absolute; inset: 0; width: 100%; height: 100%; color: var(--accent); pointer-events: none; transition: opacity 200ms; }
 .chain-links-fading { opacity: 0.15; }
-.chain-link { fill: none; stroke: currentColor; stroke-width: 2; transition: opacity 200ms; }
+.chain-link { fill: none; stroke: currentColor; stroke-width: 2; vector-effect: non-scaling-stroke; transition: opacity 200ms; }
 .chain-dimmed { opacity: 0.18; }
-.chain-node { position: relative; display: flex; align-items: center; justify-content: center; width: 40px; height: 30px; border-radius: 6px; font-size: 0.875rem; font-weight: 700; cursor: pointer; }
+.chain-node { position: relative; display: flex; align-items: center; justify-content: center; width: 66.67%; height: 50%; border-radius: 6px; font-size: clamp(0.625rem, 2.3cqi, 0.875rem); font-weight: 700; cursor: pointer; }
 .chain-node::after { content: ""; position: absolute; inset: -7px -2px; }
 .chain-node-gap { border: 1px dashed var(--gap); background: var(--card); color: var(--gap); box-shadow: 0 0 0 2px color-mix(in srgb, var(--gap) 60%, transparent); }
 .chain-node-head { outline: 2px solid var(--accent); outline-offset: 3px; }
 .chain-node-selected { box-shadow: 0 0 0 3px var(--foreground); z-index: 1; }
 .chain-node:focus-visible { outline: 2px solid var(--foreground); outline-offset: 4px; z-index: 2; }
-.chain-special { position: absolute; top: 1px; right: 2px; font-size: 0.625rem; line-height: 1; color: inherit; }
-.chain-gap-closed { position: absolute; bottom: 2px; right: 2px; width: 6px; height: 6px; border-radius: 9999px; background: var(--color-extra-400, currentColor); box-shadow: 0 0 0 1px var(--background, transparent); }
+.chain-special { position: absolute; top: 1px; right: 2px; font-size: 0.7em; line-height: 1; color: inherit; }
+.chain-gap-closed { position: absolute; bottom: 2px; right: 2px; width: 0.45em; height: 0.45em; border-radius: 9999px; background: var(--color-extra-400, currentColor); box-shadow: 0 0 0 1px var(--background, transparent); }
 .chain-node:active { scale: 0.96; }
 
 @media (hover: hover) and (pointer: fine) {
@@ -304,6 +303,10 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; }
 .compare-swatch { display: inline-block; inline-size: 0.875rem; block-size: 0.875rem; border-radius: 0.25rem; }
 .compare-grid { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 0.375rem; }
 .compare-cell { aspect-ratio: 4 / 3; min-block-size: 2rem; border-radius: 0.375rem; font-size: 0.75rem; font-weight: 700; font-variant-numeric: tabular-nums; cursor: pointer; }
+@media (max-width: 639px) {
+  .compare-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
+  .compare-cell { aspect-ratio: 2 / 1; min-block-size: 2.25rem; font-size: 0.875rem; }
+}
 .compare-cell-a { background: var(--compare-a); color: var(--accent-fg); }
 .compare-cell-b { background: var(--compare-b); color: var(--background); }
 .compare-cell-both { background: linear-gradient(135deg, var(--compare-a) 50%, var(--compare-b) 50%); color: var(--background); }

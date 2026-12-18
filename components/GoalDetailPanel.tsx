@@ -71,36 +71,15 @@ export default function GoalDetailPanel({
                   {count !== 1 ? "s" : ""} scored in this minute
                 </span>
               ) : (
-                <span className="text-gap-400 font-medium">Gap minute</span>
+                <span className="text-gap-400 font-medium">Never scored in this minute</span>
               )}
             </p>
           </div>
         </div>
 
-        {/* Added time explanatory note for 45 and 90 */}
-        {isSpecial && (
-          <div className="text-right text-xs text-gap-300/90 bg-gap-950/40 border border-gap-500/20 rounded-lg px-3 py-1.5">
-            Includes added-time goals
-          </div>
-        )}
       </div>
 
-      {/* Content: Goals List or Gap Message */}
-      {count === 0 ? (
-        <div className="flex items-center gap-3 rounded-lg border border-gap-500/30 bg-gap-950/20 p-4 text-gap-200">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full border-2 border-gap-400/80 bg-gap-500/10 shadow">
-            <span className="h-2 w-2 rounded-full bg-gap-400 animate-pulse" />
-          </div>
-          <div>
-            <p className="text-sm font-semibold text-gap-300">
-              Never scored in minute {minute}
-            </p>
-            <p className="text-xs text-tone-400 mt-0.5">
-              This minute remains one of the player&apos;s silent gaps on the clock.
-            </p>
-          </div>
-        </div>
-      ) : (
+      {count > 0 && (
         <div className="space-y-2">
           <GoalsList goals={goals.slice(0, 5)} />
           {remainingCount > 0 && (

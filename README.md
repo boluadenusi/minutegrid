@@ -1,53 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Minute Grid
 
-## Getting Started
+Which minutes of the match has a footballer scored in? Minute Grid shows every
+current top-5 league player's goals on a 90-minute clock, so you can see which
+players have scored in every minute and which minutes they have never scored in.
 
-First, run the development server:
+## What's on the site
 
-```bash
+- **Home (`/`):** players who have scored in all 90 minutes, players one to five
+  minutes away, gaps closed this month, and a league and club explorer.
+- **Player page (`/player/[id]`):** the minutes 1 to 90 drawn as chains of
+  consecutive scored minutes. Gaps are dashed. Select a minute to see its goals
+  and highlight its chain, and click anywhere else to deselect. Extra-time goals
+  (after minute 90) are listed separately. **Share** copies a link to the
+  player, or to the selected minute (`?minute=34`), and opens the share menu on
+  phones. Link previews use the player's chain image (`/player/[id]/chain-image`).
+- **Compare (`/compare?a=…&b=…`):** two players side by side, minute by minute.
+- **Coverage (`/coverage`):** the competitions counted and where their data comes from.
+
+Search for a player from the search box or with Cmd+K (Ctrl+K on Windows and
+Linux). Searching on a player page switches the page to the chosen player.
+
+### What counts
+
+Goals from the last 10 years in:
+
+- the Premier League, LaLiga, Serie A, Bundesliga and Ligue 1;
+- their domestic cups and super cups: FA Cup, EFL/Carabao Cup, Community Shield,
+  Copa del Rey, Supercopa, DFB-Pokal, DFL-Supercup, Coppa Italia, Supercoppa,
+  Coupe de France, Coupe de la Ligue (until 2020) and Trophée des Champions;
+- the Champions League, Europa League, Conference League and UEFA Super Cup,
+  without qualifying rounds.
+
+The list lives in `scripts/scope.py`. Minutes 45 and 90 include added time.
+
+## Running it
+
+Needs Node 22 or later.
+
+```
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-The home page shows players at top-5 league clubs who have scored in all 90
-minutes and those missing one to five minutes. `/coverage` lists the
-competitions counted (`scripts/scope.py`): the Premier League, LaLiga, Serie A,
-Bundesliga and Ligue 1; their domestic cups and super cups (FA Cup, EFL/Carabao
-Cup, Community Shield, Copa del Rey, Supercopa, DFB-Pokal, DFL-Supercup, Coppa
-Italia, Supercoppa, Coupe de France, Coupe de la Ligue until 2020, Trophée des
-Champions); and the Champions League, Europa League, Conference League and UEFA
-Super Cup (no qualifying rounds). Only goals from the last 10 years count.
+Then open http://localhost:3000. The site reads the JSON already committed in
+`data/`, so it runs without the Python pipeline.
 
 ## Data
 
 - **History:** Transfermarkt up to its last day (2026-07-06), read from the
   snapshot in `data/base/`. For the cups and super cups, each season uses
-  whichever of Transfermarkt and ESPN has more goals; the EFL Cup, Coupe de
-  France and Coupe de la Ligue come from ESPN only (Transfermarkt lacks them).
-  Sources are never mixed within one competition-season.
-- **Live:** ESPN's public feed for everything after Transfermarkt's last day.
-  PitchAPI is retired and its scripts removed (see git history); player photos
-  and club logos in `data/images.json` were collected from it and no longer update.
+  whichever of Transfermarkt and ESPN has more goals. The EFL Cup, Coupe de
+  France and Coupe de la Ligue come from ESPN only, because Transfermarkt lacks
+  them. Sources are never mixed within one competition-season.
+- **Live:** ESPN's public feed, for everything after Transfermarkt's last day.
 - **Players:** only players in a current ESPN squad of a top-5 league club.
-  They are matched to Transfermarkt by date of birth and name, then club and
-  name, then by goals. Players Transfermarkt does not know get an ESPN-only page.
+  They are matched to Transfermarkt by date of birth and name, then by club and
+  name, then by goals. Players Transfermarkt doesn't know get an ESPN-only page.
   Unmatched players are listed in `data/espn/review.csv` and not shown.
+- **Photos and logos:** `data/images.json`, collected from PitchAPI. PitchAPI is
+  retired (its scripts are in git history), so these no longer update.
 
-### Updates run by themselves
+### Automatic updates
 
-`.github/workflows/update-data.yml` runs every 3 hours on GitHub: it fetches the
-last few days from ESPN and the squads (once a day), rebuilds `data/`, and
-commits the changes. A host connected to the repository (e.g. Vercel)
-redeploys on that commit. Use "Run workflow" in the Actions tab to run it now.
+`.github/workflows/update-data.yml` runs every 3 hours on GitHub. It fetches the
+last few days of goals from ESPN (and the squads once a day), rebuilds `data/`,
+runs the tests, and commits the changes only if they pass. A host connected to
+the repository, such as Vercel, redeploys on that commit. To run it now, use
+**Run workflow** in the Actions tab.
 
-### One-time setup (on your computer, before the first push)
+### Building the data from scratch
+
+Only needed once, on your own computer, before the first push:
 
 ```
 pip install -r scripts/requirements.txt
@@ -57,62 +80,43 @@ python scripts/espn_sync.py --report    # coverage per competition and season
 python scripts/prep.py
 ```
 
-Commit `data/` (including `data/base/` and `data/espn/`). `data/espn_cache/` is
-ignored. The backfill can be rerun safely; finished seasons are skipped.
+Commit `data/`, including `data/base/` and `data/espn/`. `data/espn_cache/` is
+git-ignored. The backfill can be rerun safely: finished seasons are skipped.
 
-Open player search from the search control or with Cmd+K (Ctrl+K on Windows
-and Linux). Search on a player page morphs the current visualization to the
-selected player.
+`next.config.ts` keeps the pipeline's own files out of the deployed server
+bundle. `next build` still warns that `data/` holds many files; that is expected.
 
-Run the board generation tests with
-`python -m unittest discover -s tests -p test_boards.py`.
+## Tests
 
-Player pages show chains of consecutive scored
-minutes from 1 to 90; minutes 45 and 90 include added time. Select a node to
-move the shared timeline, or hover or focus it to inspect its chain. The
-Player links, including older `?view=chain` links, open the chain view directly.
-Player link previews use the chain share card.
+```
+npm test                              # chains, compare, search, theme, …
+python -m unittest discover -s tests  # data pipeline and boards
+```
 
-The chain calculation can be checked with Node 22 or later:
-`node --experimental-strip-types --test tests/chains.test.mjs`.
-To check server-rendered player pages, run `npm run build`, start
-`npm run start -- -p 3011`, then run
-`node --test tests/player-chain-page.test.mjs`. Set `TEST_BASE_URL` to use
-a different running server.
+`tests/theme.test.mjs` checks colour contrast, simulated colour-vision
+deficiencies and share-image font support.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`tests/player-chain-page.test.mjs` checks the server-rendered player page and is
+skipped unless a server is running:
+
+```
+npm run build
+npm run start -- -p 3011
+TEST_BASE_URL=http://localhost:3011 npm test
+```
 
 ## Theme
 
 The theme is [Pixel Arcade](https://palletism.art/collections/pixel-arcade):
-midnight, arcade red, coin blue and screen white, with Jersey 15 and Rubik.
-The app uses no pack imagery. Colors, derived shades, Tailwind color mappings,
-font selection and share-card font names are in `app/theme.css`. Font files
-are self-hosted with `next/font/local` and are distributed with their Google
-Fonts SIL Open Font Licenses in `app/fonts/`.
+midnight, arcade red, coin blue and screen white, with Jersey 15 and Rubik. No
+pack imagery is used. Colours, derived shades, Tailwind colour mappings, fonts
+and share-image font names are in `app/theme.css`. Fonts are self-hosted with
+`next/font/local`, with their SIL Open Font Licenses in `app/fonts/`.
 
 To switch to [Halftone Press](https://palletism.art/collections/halftone-press)
 or [Graphite Sketch](https://palletism.art/collections/graphite-sketch),
-uncomment its `:root` block at the end of `app/theme.css`, leave the other
-block commented, and rebuild. Both alternative font pairs are already
-available locally. The share cards read the same active tokens.
+uncomment its `:root` block at the end of `app/theme.css`, leave the other one
+commented, and rebuild. Share images use the same tokens.
 
-The shared heat buckets are 1, 2, 3–4 and 5+ goals. Their brightness increases
-with the count; dashed borders and rings independently mark missing minutes.
-Run `node --experimental-strip-types --test tests/theme.test.mjs` to check
-contrast, simulated color-vision deficiencies, and image-renderer font support.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Goal counts are shaded in four steps (1, 2, 3–4 and 5+ goals), brighter for
+more goals. Dashed borders and rings mark minutes never scored in.
