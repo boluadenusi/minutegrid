@@ -5,7 +5,7 @@ athlete_id,name,dob,team,competition_id
 178237,Jorge Salinas,2007-04-03,Racing Santander,ES1
 181582,Adrien Monfray,1990-12-20,Troyes,FR1
 182573,Steven Hall,2005-01-16,Brighton & Hove Albion,GB1
-184757,Jorge Castillo,2006-03-26,Atlético Madrid,ES1
+184757,Jorge Castillo,2006-05-23,Atlético Madrid,ES1
 186306,Mohamed Coulibaly,1988-08-07,AJ Auxerre,FR1
 190167,Maximilian Rohr,1995-06-27,SV Elversberg,L1
 198150,Matteo Pisseri,1991-11-21,Frosinone,IT1
@@ -30,6 +30,7 @@ athlete_id,name,dob,team,competition_id
 300471,Alvaro Mantilla,2000-05-09,Racing Santander,ES1
 307725,Mario Vuskovic,2001-11-16,Hamburg SV,L1
 3097232,Robert-Daniel Corduneanu,,Fiorentina,IT1
+3097588,Abdelhak Ben Idder,,Nice,FR1
 3098218,Alessandro Di Nunzio,,AS Roma,IT1
 3098291,Sean Dulic,,TSG Hoffenheim,L1
 3098337,Clemens Lippmann,,SC Paderborn 07,L1
@@ -206,7 +207,7 @@ athlete_id,name,dob,team,competition_id
 365318,Jesse Bisiwu,2008-01-22,Barcelona,ES1
 365351,Chibuzo Nwoko,2005-12-05,Fulham,GB1
 366362,Florian Pruhs,2006-02-06,SC Paderborn 07,L1
-366370,Jano Horst,2002-06-19,SC Paderborn 07,L1
+366370,Jano Ter Horst,2002-06-19,SC Paderborn 07,L1
 366828,Jonah Sticker,2004-05-08,SC Paderborn 07,L1
 366972,Matteo Dagasso,2004-04-01,Venezia,IT1
 367058,Nyamekye Awortwie-Grant,2000-08-07,SC Paderborn 07,L1
@@ -354,6 +355,7 @@ athlete_id,name,dob,team,competition_id
 422950,Djibril Diallo,2009-03-09,Parma,IT1
 422953,Federico Croci,2010-07-01,Fiorentina,IT1
 422962,Christian Lupo,2009-05-29,Lecce,IT1
+422964,Thâo Mouapa Mwa Meuraillo,2009-09-24,Stade Rennais,FR1
 422968,Kenan Doganay,2009-01-22,Bayer Leverkusen,L1
 422969,Aymen Ammaouch,2009-09-30,Toulouse,FR1
 5324063,Arnis Ademi,,Fiorentina,IT1
@@ -384,7 +386,7 @@ athlete_id,name,dob,team,competition_id
 5334015,Bocar Wade,,Le Havre AC,FR1
 5334016,Makar Kotovshchikov,,Espanyol,ES1
 5334073,Kevin Fustini,,Como,IT1
-5334099,Marc Scuri Martí,,Sevilla,ES1
+5334099,Marc Scuri,2005-08-21,Sevilla,ES1
 5334100,Tamiou Miguel Kpebane,,Sevilla,ES1
 5334104,Ilies Belmokhtar,,AS Monaco,FR1
 5334138,Kwesi Sorotu Badori,,Bologna,IT1
@@ -403,3 +405,6 @@ athlete_id,name,dob,team,competition_id
 5336099,Harold Ikenna William,,AFC Bournemouth,GB1
 5336530,Ebroni Gnoan,,Le Havre AC,FR1
 5337579,Wassim Dardake,,Toulouse,FR1
+5337913,Michael Akinjogunla,,Toulouse,FR1
+5337922,Abdine Toholin,,Angers,FR1
+5337923,Alix Hugon,,Angers,FR1
