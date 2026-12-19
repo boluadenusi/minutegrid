@@ -26853,6 +26853,12 @@ CDF,401937575,2026-12-19,18066,Annecy,FC Limonest,272616,Clément Billemaz,18,0,
 CDF,401937575,2026-12-19,19388,FC Limonest,Annecy,5329405,Théo Braillon,49,0,49,False,False,False
 CDF,401937576,2026-12-19,2697,Le Mans,Lannion,407614,William Harhouz,52,0,52,False,False,False
 CDF,401937576,2026-12-19,2697,Le Mans,Lannion,233702,Dame Guèye,78,0,78,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,329690,Maghnes Akliouche,15,0,15,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,329690,Maghnes Akliouche,36,0,36,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,403419,Quentin Ndjantou,54,0,54,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,265869,Ferran Torres,82,0,82,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,3121652,Younes Idder,86,0,86,False,False,False
+CDF,401937577,2026-12-19,160,Paris Saint-Germain,Saint-Pierre Milizac,379088,Senny Mayulu,89,0,89,False,False,False
 CDF,401937582,2026-12-19,3236,Le Havre AC,Racing Club de France,325043,Kaito Mizuta,60,0,60,False,False,False
 CDF,401937582,2026-12-19,22139,Racing Club de France,Le Havre AC,5329748,Cheickne Samassa,61,0,61,False,False,False
 CDF,401937582,2026-12-19,3236,Le Havre AC,Racing Club de France,243514,Josh Maja,89,0,89,False,False,True
@@ -26869,11 +26875,21 @@ ES1,401882758,2026-12-19,243,Sevilla,Racing Santander,322993,Robbie Ure,14,0,14,
 ES1,401882758,2026-12-19,243,Sevilla,Racing Santander,259513,Rubén Vargas,34,0,34,False,False,False
 ES1,401882758,2026-12-19,243,Sevilla,Racing Santander,258923,Giorgi Kochorashvili,83,0,83,False,False,False
 ES1,401882758,2026-12-19,243,Sevilla,Racing Santander,5334099,Marc Scuri,90,0,90,False,False,False
+ES1,401882760,2026-12-19,97,Osasuna,Villarreal,288760,Aimar Oroz,5,0,5,False,False,False
+ES1,401882760,2026-12-19,102,Villarreal,Osasuna,271904,Carlos Romero,8,0,8,False,False,False
+ES1,401882760,2026-12-19,102,Villarreal,Osasuna,300002,Georges Mikautadze,31,0,31,False,False,False
+ES1,401882760,2026-12-19,102,Villarreal,Osasuna,300002,Georges Mikautadze,35,0,35,False,False,False
+ES1,401882762,2026-12-19,83,Barcelona,Real Sociedad,231050,Raphinha,1,0,1,False,False,False
+ES1,401882762,2026-12-19,83,Barcelona,Real Sociedad,231050,Raphinha,5,0,5,False,False,False
+ES1,401882762,2026-12-19,83,Barcelona,Real Sociedad,176399,João Cancelo,51,0,51,False,False,False
 GB1,401878740,2026-12-19,349,AFC Bournemouth,Coventry City,346588,António Silva,45,1,45,False,True,False
 GB1,401878740,2026-12-19,388,Coventry City,AFC Bournemouth,302002,Tatsuhiro Sakamoto,89,0,89,False,False,False
 GB1,401879199,2026-12-19,382,Manchester City,Hull City,253989,Erling Haaland,42,0,42,False,False,False
 GB1,401879199,2026-12-19,382,Manchester City,Hull City,253989,Erling Haaland,76,0,76,False,False,False
 GB1,401879199,2026-12-19,306,Hull City,Manchester City,366363,Ilyas Ansah,86,0,86,False,False,False
+GB1,401879200,2026-12-19,364,Liverpool,Tottenham Hotspur,249524,Cody Gakpo,37,0,37,False,False,False
+GB1,401879200,2026-12-19,367,Tottenham Hotspur,Liverpool,194450,James Maddison,55,0,55,False,False,False
+GB1,401879200,2026-12-19,364,Liverpool,Tottenham Hotspur,249524,Cody Gakpo,83,0,83,False,False,False
 GB1,401879201,2026-12-19,357,Leeds United,Fulham,197717,Dominic Calvert-Lewin,78,0,78,False,False,False
 GB1,401879201,2026-12-19,357,Leeds United,Fulham,203072,Daniel James,86,0,86,False,False,False
 GB1,401879201,2026-12-19,357,Leeds United,Fulham,197717,Dominic Calvert-Lewin,90,2,90,False,True,False
@@ -26882,6 +26898,9 @@ GB1,401879203,2026-12-19,361,Newcastle United,Brentford,243386,Harvey Barnes,34,
 GB1,401879203,2026-12-19,361,Newcastle United,Brentford,202232,Joelinton,47,0,47,False,False,False
 GB1,401879203,2026-12-19,361,Newcastle United,Brentford,243386,Harvey Barnes,51,0,51,False,False,False
 GB1,401879203,2026-12-19,361,Newcastle United,Brentford,359651,Matias Fernandez-Pardo,57,0,57,False,False,False
+IT1,401874813,2026-12-19,111,Juventus,AS Roma,252971,Randal Kolo Muani,18,0,18,False,False,False
+IT1,401874813,2026-12-19,111,Juventus,AS Roma,298349,Nick Woltemade,42,0,42,False,False,True
+IT1,401874813,2026-12-19,111,Juventus,AS Roma,312659,Francisco Conceição,79,0,79,False,False,False
 IT1,401874973,2026-12-19,115,Parma,Sassuolo,261274,Emanuele Valeri,40,0,40,False,False,False
 IT1,401874973,2026-12-19,3997,Sassuolo,Parma,286929,Sebastiano Esposito,68,0,68,False,False,True
 IT1,401874973,2026-12-19,3997,Sassuolo,Parma,284212,Kristian Thorstvedt,89,0,89,False,False,False
@@ -26903,3 +26922,5 @@ L1,401884698,2026-12-19,131,Bayer Leverkusen,Eintracht Frankfurt,212330,Patrik S
 L1,401884698,2026-12-19,131,Bayer Leverkusen,Eintracht Frankfurt,361258,Afonso Moreira,88,0,88,False,False,False
 L1,401884698,2026-12-19,131,Bayer Leverkusen,Eintracht Frankfurt,263134,Nathan Tella,90,2,90,False,True,False
 L1,401884698,2026-12-19,125,Eintracht Frankfurt,Bayer Leverkusen,418030,Malik Pimpong,90,0,90,False,False,False
+L1,401884699,2026-12-19,11420,RB Leipzig,Borussia Dortmund,222176,Christopher Nkunku,10,0,10,False,False,False
+L1,401884699,2026-12-19,11420,RB Leipzig,Borussia Dortmund,222176,Christopher Nkunku,81,0,81,False,False,False
