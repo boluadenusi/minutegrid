@@ -5,7 +5,7 @@ athlete_id,name,dob,team,competition_id
 178237,Jorge Salinas,2007-04-03,Racing Santander,ES1
 181582,Adrien Monfray,1990-12-20,Troyes,FR1
 182573,Steven Hall,2005-01-16,Brighton & Hove Albion,GB1
-184757,Jorge Castillo,2006-05-23,Atlético Madrid,ES1
+184757,Jorge Castillo,2006-03-26,Atlético Madrid,ES1
 186306,Mohamed Coulibaly,1988-08-07,AJ Auxerre,FR1
 190167,Maximilian Rohr,1995-06-27,SV Elversberg,L1
 198150,Matteo Pisseri,1991-11-21,Frosinone,IT1
@@ -358,6 +358,7 @@ athlete_id,name,dob,team,competition_id
 422964,Thâo Mouapa Mwa Meuraillo,2009-09-24,Stade Rennais,FR1
 422968,Kenan Doganay,2009-01-22,Bayer Leverkusen,L1
 422969,Aymen Ammaouch,2009-09-30,Toulouse,FR1
+422971,Ludovico Varali,2009-01-17,Parma,IT1
 5324063,Arnis Ademi,,Fiorentina,IT1
 5324162,Jesús Cruz Morales,,Sevilla,ES1
 5325687,Angel Daniel Garcia,,Lyon,FR1
@@ -408,3 +409,9 @@ athlete_id,name,dob,team,competition_id
 5337913,Michael Akinjogunla,,Toulouse,FR1
 5337922,Abdine Toholin,,Angers,FR1
 5337923,Alix Hugon,,Angers,FR1
+5338212,Rayann Amedivlo,,AJ Auxerre,FR1
+5338213,Mathis Gaudin,,Le Mans,FR1
+5338214,Mohamed Ediman,,Le Mans,FR1
+5338215,Enzo Kost,,Le Mans,FR1
+5338216,Samba Hane Diop,,Brest,FR1
+5338217,Naël-Badice Betka,,Troyes,FR1
