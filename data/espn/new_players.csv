@@ -231,6 +231,7 @@ athlete_id,name,dob,team,competition_id
 384575,Oscar Naasei Oppong,2005-02-24,Real Madrid,ES1
 385000,Christ Tapé,2006-03-02,Toulouse,FR1
 385593,Vakho Salia,2007-08-30,Newcastle United,GB1
+386167,Aldrine Kibet,2006-06-13,Celta Vigo,ES1
 386387,Merwan Ifnaoui,1998-10-22,Troyes,FR1
 386465,Vitalie Becker,2005-03-03,Schalke 04,L1
 386505,David Puczka,2005-01-26,Genoa,IT1
@@ -415,3 +416,4 @@ athlete_id,name,dob,team,competition_id
 5338215,Enzo Kost,,Le Mans,FR1
 5338216,Samba Hane Diop,,Brest,FR1
 5338217,Naël-Badice Betka,,Troyes,FR1
+5338401,Melvin Jambry,,Stade Rennais,FR1
