@@ -26950,6 +26950,8 @@ CDF,401937574,2026-12-20,17623,US Marseille Endoume,Bourg-Peronnas,5331485,Alexa
 CDF,401937578,2026-12-20,7718,Concarneau,FC Fleury 91,392477,Kaïs Benabdelouahed,11,0,11,False,False,False
 CDF,401937578,2026-12-20,18400,FC Fleury 91,Concarneau,285710,Kevin Farade,74,0,74,False,False,True
 CDF,401937578,2026-12-20,7718,Concarneau,FC Fleury 91,94275,Flavio Da Silva,85,0,85,False,False,False
+CDF,401937580,2026-12-20,175,Lens,Reipertswiller,258871,Michaël Cuisance,14,0,14,False,False,False
+CDF,401937580,2026-12-20,175,Lens,Reipertswiller,215687,Florian Sotoca,27,0,27,False,False,False
 CDF,401937583,2026-12-20,18064,Racing Besancon,Pays de Saint-Omer,5328592,Alexis Chaillet,5,0,5,False,False,False
 CDF,401937583,2026-12-20,18064,Racing Besancon,Pays de Saint-Omer,5328592,Alexis Chaillet,18,0,18,False,False,False
 CDF,401937583,2026-12-20,134101,Pays de Saint-Omer,Racing Besancon,5331049,Enzo Hairion,41,0,41,False,False,False
@@ -26971,6 +26973,10 @@ ES1,401882759,2026-12-20,99,Málaga,Rayo Vallecano,373542,Adrián Niño,3,0,3,Fa
 ES1,401882759,2026-12-20,101,Rayo Vallecano,Málaga,277292,Adrià Pedrosa,50,0,50,False,False,False
 ES1,401882759,2026-12-20,101,Rayo Vallecano,Málaga,260740,Jorge de Frutos,52,0,52,False,False,False
 ES1,401882759,2026-12-20,99,Málaga,Rayo Vallecano,373542,Adrián Niño,82,0,82,False,False,False
+ES1,401882761,2026-12-20,2922,Getafe,Levante,218122,Enes Ünal,90,1,90,False,True,True
+ES1,401882763,2026-12-20,86,Real Madrid,Deportivo,231388,Kylian Mbappé,20,0,20,False,False,True
+ES1,401882763,2026-12-20,86,Real Madrid,Deportivo,231388,Kylian Mbappé,65,0,65,False,False,False
+ES1,401882763,2026-12-20,86,Real Madrid,Deportivo,291281,Jude Bellingham,78,0,78,False,False,False
 ES1,401882764,2026-12-20,1068,Atlético Madrid,Celta Vigo,206474,Marcos Llorente,45,2,45,False,True,False
 ES1,401882764,2026-12-20,1068,Atlético Madrid,Celta Vigo,257786,Dávid Hancko,84,0,84,False,False,False
 ES1,401882766,2026-12-20,96,Alavés,Elche,181757,Toni Martínez,59,0,59,False,False,False
@@ -26991,6 +26997,10 @@ GB1,401879204,2026-12-20,359,Arsenal,Manchester United,292062,Piero Hincapié,32
 GB1,401879204,2026-12-20,360,Manchester United,Arsenal,124091,Bruno Fernandes,45,4,45,False,True,True
 GB1,401879204,2026-12-20,359,Arsenal,Manchester United,231182,Kai Havertz,49,0,49,False,False,False
 GB1,401879204,2026-12-20,360,Manchester United,Arsenal,124091,Bruno Fernandes,52,0,52,False,False,False
+IT1,401874777,2026-12-20,114,Napoli,Atalanta,309273,Rasmus Højlund,15,0,15,False,False,False
+IT1,401874777,2026-12-20,105,Atalanta,Napoli,194711,Franck Kessié,40,0,40,False,False,True
+IT1,401874777,2026-12-20,114,Napoli,Atalanta,255850,Scott McTominay,45,1,45,False,True,False
+IT1,401874777,2026-12-20,105,Atalanta,Napoli,258158,Nikola Krstovic,65,0,65,False,False,False
 IT1,401874785,2026-12-20,239,Torino,Cagliari,210392,Rolando Mandragora,31,0,31,False,False,True
 IT1,401874836,2026-12-20,109,Fiorentina,Bologna,312757,Mateo Pellegrino,12,0,12,False,False,False
 IT1,401874836,2026-12-20,107,Bologna,Fiorentina,91873,Matteo Darmian,51,0,51,False,False,False
@@ -27001,6 +27011,9 @@ IT1,401875045,2026-12-20,118,Udinese,Genoa,377170,Idrissa Gueye,77,0,77,False,Fa
 IT1,401875118,2026-12-20,17530,Venezia,Monza,288472,Akor Adams,21,0,21,False,False,False
 IT1,401875118,2026-12-20,4007,Monza,Venezia,362776,Ebenezer Akinsanmiro,28,0,28,False,False,False
 IT1,401875118,2026-12-20,4007,Monza,Venezia,384482,Gustavo Varela,63,0,63,False,False,False
+L1,401884693,2026-12-20,133,Schalke 04,Borussia Mönchengladbach,237224,Hwang Hee-Chan,30,0,30,False,False,False
+L1,401884693,2026-12-20,268,Borussia Mönchengladbach,Schalke 04,185906,Tim Kleindienst,50,0,50,False,False,False
+L1,401884693,2026-12-20,133,Schalke 04,Borussia Mönchengladbach,403400,Mert Can Ayhan,90,4,90,False,True,False
 L1,401884694,2026-12-20,7911,TSG Hoffenheim,1. FC Union Berlin,338854,Adam Daghim,6,0,6,False,False,False
 L1,401884694,2026-12-20,7911,TSG Hoffenheim,1. FC Union Berlin,292169,Adam Hlozek,14,0,14,False,False,False
 L1,401884694,2026-12-20,7911,TSG Hoffenheim,1. FC Union Berlin,338854,Adam Daghim,43,0,43,False,False,False
