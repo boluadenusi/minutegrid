@@ -1,10 +1,8 @@
 athlete_id,name,dob,team,competition_id,reason
-127035,Dan Casey,2007-08-30,Fulham,GB1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
 143533,Jake Bidwell,1993-03-21,Coventry City,GB1,runner-up too close
 188031,Jan Gyamerah,1995-06-18,SV Elversberg,L1,"single goal, names share no token"
 194718,Ousmane Diallo,2007-06-12,Parma,IT1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
 205916,Janik Bachmann,1996-05-06,Schalke 04,L1,runner-up too close
-250460,Demba Thiam,1989-12-02,Monza,IT1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
 253816,Ron Schallenberg,1998-10-06,Schalke 04,L1,single goal with several candidates
 279609,Riki Rodríguez,1997-09-25,Deportivo,ES1,single goal with several candidates
 282978,Hayden Hackney,2002-06-26,Everton,GB1,single goal with several candidates

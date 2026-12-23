@@ -76,6 +76,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 125383,66106,date of birth + name,Sergio Canales,Sergio Canales,2026-11-18
 125749,76467,date of birth + name,Kiko Femenía,Kiko Femenía,2026-11-18
 126703,74960,date of birth + name,Martin Dúbravka,Martin Dúbravka,2026-11-18
+127035,270221,date of birth + name,Dan Casey,Dan Casey,2026-12-23
 127262,61651,date of birth + name,Jordan Henderson,Jordan Henderson,2026-11-18
 128521,49723,date of birth + name,Timothy Chandler,Timothy Chandler,2026-11-18
 128714,466794,date of birth + name,Eric García,Eric García,2026-11-18
@@ -791,6 +792,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 250183,624258,date of birth + name,Conor Bradley,Conor Bradley,2026-11-18
 250284,849520,date of birth + name,Santiago Castro,Santiago Castro,2026-11-18
 250377,474662,date of birth + name,Hugo Magnetti,Hugo Magnetti,2026-11-18
+250460,435406,date of birth + name,Demba Thiam,Demba Thiam,2026-12-23
 250465,683840,date of birth + name,Pedri,Pedri,2026-11-18
 250478,475416,date of birth + name,Sorba Thomas,Sorba Thomas,2026-11-18
 250508,711625,date of birth + name,José Ángel Carmona,José Ángel Carmona,2026-11-22
