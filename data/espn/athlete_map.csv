@@ -252,6 +252,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 176312,175446,date of birth + name,Jonny,Jonny Otto,2026-11-18
 176399,182712,date of birth + name,João Cancelo,João Cancelo,2026-11-18
 176406,234802,date of birth + name,Renaud Ripart,Renaud Ripart,2026-11-18
+176808,236734,date of birth + name,Axel Werner,Axel Werner,2027-01-01
 176816,174094,date of birth + name,Morgan Sanson,Morgan Sanson,2026-11-18
 177545,116648,date of birth + name,Marcus Bettinelli,Marcus Bettinelli,2026-11-18
 177652,160241,date of birth + name,Kevin Akpoguma,Kevin Akpoguma,2026-11-18
@@ -355,6 +356,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 193919,290017,date of birth + name,Hassane Kamara,Hassane Kamara,2026-11-18
 193943,249513,date of birth + name,Diego Rico,Diego Rico,2026-11-18
 193977,197471,date of birth + name,Roberto Gagliardini,Roberto Gagliardini,2026-11-18
+194072,273455,date of birth + name,Abner,Felipe Abner,2027-01-01
 194114,258916,date of birth + name,Kieran Dowell,Kieran Dowell,2026-11-18
 194115,258889,date of birth + name,Dominic Solanke,Dominic Solanke,2026-11-18
 194121,226049,date of birth + name,Freddie Woodman,Freddie Woodman,2026-11-18
@@ -1433,6 +1435,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 303787,579928,date of birth + name,Sebastian Nanasi,Sebastian Nanasi,2026-11-18
 303792,553285,date of birth + name,Tim Lemperle,Tim Lemperle,2026-11-18
 303793,451677,date of birth + name,Christos Tzolis,Christos Tzolis,2026-11-18
+303794,425306,date of birth + name,Matt Turner,Matt Turner,2027-01-01
 303804,676042,date of birth + name,Juanlu Sanchez,Juanlu Sánchez,2026-11-18
 303821,580195,date of birth + name,Jamal Musiala,Jamal Musiala,2026-11-18
 303906,624942,date of birth + name,Raúl Moro,Raúl Moro,2026-11-18
@@ -1551,6 +1554,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 309185,827734,date of birth + name,Ange-Yoan Bonny,Ange-Yoan Bonny,2026-11-18
 309241,668547,date of birth + name,Máximo Perrone,Máximo Perrone,2026-11-18
 309273,610442,date of birth + name,Rasmus Højlund,Rasmus Højlund,2026-11-18
+309471,831162,date of birth + name,Gino Infantino,Gino Infantino,2027-01-01
 309518,641537,date of birth + name,Tommaso Baldanzi,Tommaso Baldanzi,2026-11-18
 309570,490384,date of birth + name,Koni De Winter,Koni De Winter,2026-11-18
 309634,569457,date of birth + name,Tim Breithaupt,Tim Breithaupt,2026-11-18
@@ -1566,6 +1570,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 310216,568559,date of birth + name,Radu Dragusin,Radu Drăgușin,2026-11-18
 310259,633306,date of birth + name,Ivan Azón,Iván Azón,2026-11-18
 310452,861410,date of birth + name,Arda Güler,Arda Güler,2026-11-18
+310476,836518,date of birth + name,Ignacio Miramon,Ignacio Miramón,2027-01-01
 310599,696589,date of birth + name,Tim Iroegbunam,Tim Iroegbunam,2026-11-18
 310607,645686,date of birth + name,Lamare Bogarde,Lamare Bogarde,2026-11-18
 310637,811778,date of birth + name,Álvaro Carreras,Álvaro Carreras,2026-11-18
@@ -1626,6 +1631,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 318090,903611,date of birth + name,Nilson Angulo,Nilson Angulo,2026-11-18
 318098,953901,date of birth + name,Santiago Mouriño,Santiago Mouriño,2026-11-18
 318181,909758,date of birth + name,Federico Redondo,Federico Redondo,2026-11-18
+318238,886152,date of birth + name,Thomas Gillier,Thomas Gillier,2027-01-01
 318284,983989,date of birth + name,Facundo Buonanotte,Facundo Buonanotte,2026-11-18
 318316,842341,date of birth + name,Maxime Estève,Maxime Estève,2026-11-18
 318389,659543,date of birth + name,Matthis Abline,Matthis Abline,2026-11-18
@@ -1784,6 +1790,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 331586,652331,date of birth + name,Javi Rueda,Javi Rueda,2026-11-18
 331636,857653,date of birth + name,Lucas Calodat,Lucas Calodat,2026-11-18
 331770,929899,date of birth + name,Rahim Alhassane,Rahim Alhassane,2026-11-18
+332018,712911,date of birth + name,Jasper Samooja,Jasper Samooja,2027-01-01
 332246,719999,date of birth + name,Andrés Castrín,Andrés Castrín,2026-11-18
 332325,701757,date of birth + name,Keke Topp,Keke Topp,2026-11-18
 332343,834397,date of birth + name,Mike Penders,Mike Penders,2026-11-18
@@ -1820,6 +1827,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 334283,622031,date of birth + name,Tommaso De Nipoti,Tommaso De Nipoti,2026-11-18
 334359,810411,date of birth + name,Pablo Pagis,Pablo Pagis,2026-11-18
 334374,977464,date of birth + name,Arthur,Arthur,2026-11-18
+334756,891353,date of birth + name,Cuiabano,Cuiabano,2027-01-01
 334793,980575,date of birth + name,Oumar Ngom,Oumar Ngom,2026-11-18
 334986,842338,date of birth + name,Enzo Tchato,Enzo Tchato,2026-11-18
 335061,468192,date of birth + name,Daniel Birligea,Daniel Bîrligea,2026-11-18
@@ -1845,6 +1853,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 337855,864112,date of birth + name,Basar Önal,Başar Önal,2026-11-18
 337858,747720,date of birth + name,Jayden Addai,Jayden Addai,2026-11-18
 337970,948294,date of birth + name,Nico Paz,Nico Paz,2026-11-18
+337972,787618,date of birth + name,Valentin Carboni,Valentín Carboni,2027-01-01
 338006,807688,date of birth + name,Yassin Belkhdim,Yassin Belkhdim,2026-11-18
 338266,798929,date of birth + name,Gvidas Gineitis,Gvidas Gineitis,2026-11-18
 338814,973085,date of birth + name,Carlos Baleba,Carlos Baleba,2026-11-18
@@ -2003,12 +2012,14 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 357425,1208968,date of birth + name,Djibril Coulibaly,Djibril Coulibaly,2026-11-18
 357683,700106,date of birth + name,Brajan Gruda,Brajan Gruda,2026-11-18
 357684,720162,date of birth + name,Justin Diehl,Justin Diehl,2026-11-18
+357685,795762,date of birth + name,Elias-Geoffrey Bakatukanda,Elias Bakatukanda,2027-01-01
 357719,1012564,date of birth + name,Rayan,Rayan,2026-11-18
 357801,990148,date of birth + name,Konstantinos Karetsas,Konstantinos Karetsas,2026-11-18
 358084,1047261,date of birth + name,Caleb Kporha,Caleb Kporha,2026-11-18
 358180,926309,date of birth + name,Shea Lacey,Shea Lacey,2026-11-18
 358445,1082774,date of birth + name,Alexsandro Amorim,Amorim,2026-11-18
 358496,829316,date of birth + name,Maurice Krattenmacher,Maurice Krattenmacher,2026-11-18
+358746,1052439,date of birth + name,Kendry Páez,Kendry Páez,2027-01-01
 358975,1089202,date of birth + name,Moïse Bombito,Moïse Bombito,2026-11-18
 358999,885445,date of birth + shared name word,Hamza Igmane,Hamza Igamane,2026-11-18
 359097,1178758,date of birth + name,Malick Yalcouyé,Malick Yalcouyé,2026-11-18
@@ -2076,6 +2087,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 363218,1145504,date of birth + name,Aaron Anselmino,Aarón Anselmino,2026-11-18
 363538,1045375,date of birth + name,Niko Sigur,Niko Sigur,2026-11-18
 363886,906160,date of birth + name,Saba Goglichidze,Saba Goglichidze,2026-11-18
+363899,983810,date of birth + name,Senan Mullen,Senan Mullen,2027-01-01
 364080,664708,date of birth + shared name word,Ezequiel Fernández,Equi Fernández,2026-11-18
 364156,950393,date of birth + name,Viery,Viery,2026-11-18
 364180,548028,date of birth + name,Franjo Ivanovic,Franjo Ivanović,2026-11-18
@@ -2484,6 +2496,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 409486,1056935,date of birth + name,Edu Altozano,Edu Altozano,2026-11-18
 409491,1136279,date of birth + name,Valeri Vladimirov,Valeri Vladimirov,2026-11-18
 409541,1011131,date of birth + name,Josh King,Josh King,2026-11-18
+409662,1221818,date of birth + name,André,André,2027-01-01
 409827,937226,date of birth + name,Jannis Bärtl,Jannis Bärtl,2026-11-18
 410320,1263739,date of birth + name,Floyd Samba,Floyd Samba,2026-11-18
 410322,1172138,date of birth + name,Malik Olayiwola,Malik Olayiwola,2026-11-18
@@ -2542,6 +2555,7 @@ athlete_id,tm_player_id,method,espn_name,tm_name,mapped_on
 415744,1178695,date of birth + name,Kenny Quetant,Kenny Quetant,2026-11-18
 415867,1065454,club + name,Unai Santos,Unai Santos,2026-11-18
 416154,1231248,club + name,Francisco Baridó,Francisco Baridó,2026-11-18
+416177,1353609,date of birth + name,Jean-Baptiste Bosey,Jean-Baptiste Bosey,2027-01-01
 416401,1297628,date of birth + name,Maël Gernigon,Maël Gernigon,2026-11-18
 416403,1188254,date of birth + name,Mathis Lainé,Mathis Lainé,2026-11-18
 416416,1162968,date of birth + name,Tim Schnitzer,Tim Schnitzer,2026-11-18

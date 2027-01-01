@@ -1,7 +1,7 @@
 athlete_id,name,dob,team,competition_id
 112492,Héctor Mejía,2005-07-01,Racing Santander,ES1
 123772,Frank Lehmann,1989-04-29,SV Elversberg,L1
-169619,Ben Wilson,2001-12-05,Coventry City,GB1
+169619,Ben Wilson,1992-08-09,Coventry City,GB1
 178237,Jorge Salinas,2007-04-03,Racing Santander,ES1
 181582,Adrien Monfray,1990-12-20,Troyes,FR1
 182573,Steven Hall,2005-01-16,Brighton & Hove Albion,GB1
@@ -227,6 +227,7 @@ athlete_id,name,dob,team,competition_id
 379070,Rayan Mandengue,2006-01-06,AJ Auxerre,FR1
 380963,Sebastian Williams,2007-01-10,Crystal Palace,GB1
 381055,Daniel Armer,2007-10-23,Manchester United,GB1
+381471,Louey Farhat,2006-07-19,SC Freiburg,L1
 383070,Justin Lerma,2008-05-05,Borussia Dortmund,L1
 384168,Jesús Martínez,2004-02-08,Getafe,ES1
 384575,Oscar Naasei Oppong,2005-02-24,Real Madrid,ES1
@@ -313,6 +314,7 @@ athlete_id,name,dob,team,competition_id
 409310,Owen Asemota,2008-04-12,Aston Villa,GB1
 409318,Sergio Martínez,2007-05-15,Real Madrid,ES1
 409565,Aljaz Strajnar,2007-08-16,Monza,IT1
+409605,Damar Dixon,2004-05-03,Frosinone,IT1
 409634,Lorenzo Paratici,2008-10-21,AS Roma,IT1
 409810,Charlie Walker-Smith,2007-09-19,Crystal Palace,GB1
 409924,Callum Mills,2008-09-19,Leeds United,GB1

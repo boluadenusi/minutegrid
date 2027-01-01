@@ -41,6 +41,7 @@ athlete_id,name,dob,team,competition_id,reason
 379392,Dino Kaiser,2007-02-09,Fulham,GB1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
 386454,Frederik Schmahl,2002-12-21,SV Elversberg,L1,"single goal, names share no token"
 387472,Berkay Yilmaz,2005-02-25,SC Freiburg,L1,single goal with several candidates
+387473,Luca Podlech,2005-03-23,Schalke 04,L1,Transfermarkt player 888637 is already matched to another ESPN player
 392107,Trey Ogunsuyi,2006-11-26,Sunderland,GB1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
 408246,Kennet Eichhorn,2009-07-27,Bayer Leverkusen,L1,"single goal, names share no token"
 410687,Jules Ahoka,2005-12-17,Sunderland,GB1,"a Transfermarkt player has this name, but neither club, date of birth nor goals confirm it"
